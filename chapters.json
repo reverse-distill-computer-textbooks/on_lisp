@@ -1,0 +1,137 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. The Extensible Language",
+    "part": "Chapters 1–8"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Functions",
+    "part": "Chapters 1–8"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Functional Programming",
+    "part": "Chapters 1–8"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Utility Functions",
+    "part": "Chapters 1–8"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Returning Functions",
+    "part": "Chapters 1–8"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Functions as Representation",
+    "part": "Chapters 1–8"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Macros",
+    "part": "Chapters 1–8"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. When to Use Macros",
+    "part": "Chapters 1–8"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Variable Capture",
+    "part": "Chapters 9–16"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Other Macro Pitfalls",
+    "part": "Chapters 9–16"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. Classic Macros",
+    "part": "Chapters 9–16"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Generalized Variables",
+    "part": "Chapters 9–16"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. Compile-Time Computation",
+    "part": "Chapters 9–16"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14. Anaphoric Macros",
+    "part": "Chapters 9–16"
+  },
+  {
+    "file": "docs/15.md",
+    "title": "15. Macros Returning Functions",
+    "part": "Chapters 9–16"
+  },
+  {
+    "file": "docs/16.md",
+    "title": "16. Macro-Defining Macros",
+    "part": "Chapters 9–16"
+  },
+  {
+    "file": "docs/17.md",
+    "title": "17. Reader extensions",
+    "part": "Chapters 17–25"
+  },
+  {
+    "file": "docs/18.md",
+    "title": "18. Destructuring and matching",
+    "part": "Chapters 17–25"
+  },
+  {
+    "file": "docs/19.md",
+    "title": "19. Compiling queries",
+    "part": "Chapters 17–25"
+  },
+  {
+    "file": "docs/20.md",
+    "title": "20. Continuations",
+    "part": "Chapters 17–25"
+  },
+  {
+    "file": "docs/21.md",
+    "title": "21. Cooperative processes",
+    "part": "Chapters 17–25"
+  },
+  {
+    "file": "docs/22.md",
+    "title": "22. Choice and backtracking",
+    "part": "Chapters 17–25"
+  },
+  {
+    "file": "docs/23.md",
+    "title": "23. Parsing with augmented transition networks",
+    "part": "Chapters 17–25"
+  },
+  {
+    "file": "docs/24.md",
+    "title": "24. A Prolog-style language",
+    "part": "Chapters 17–25"
+  },
+  {
+    "file": "docs/25.md",
+    "title": "25. Object-oriented abstractions",
+    "part": "Chapters 17–25"
+  },
+  {
+    "file": "docs/appendix-packages.md",
+    "title": "Appendix. Packages",
+    "part": "Appendix"
+  }
+]
